@@ -3,7 +3,6 @@
 Técnico en **administración de sistemas y redes** (ASIR) de Málaga. Monto y mantengo servidores Linux y Windows, redes y servicios autoalojados, y tengo un home lab donde pruebo todo.
 
 - 🎓 Terminando el Grado Superior de ASIR en el CPIFP Alan Turing
-- 🔎 Busco empresa para las prácticas a partir de **febrero de 2027**
 - 🌍 Español nativo · Inglés fluido · Italiano B2
 - 💼 Portafolio: **[alestagli919.github.io](https://alestagli919.github.io)**
 - 📫 fredo34garcix@gmail.com · [LinkedIn](https://www.linkedin.com/in/alejandro-li%C3%B1an-0a424a287/)
