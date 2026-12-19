@@ -1,4 +1,4 @@
-# Hola, soy Alejandro 👋
+# Hola, soy Alejandro 
 
 Técnico en **administración de sistemas y redes** (ASIR) de Málaga. Monto y mantengo servidores Linux y Windows, redes y servicios autoalojados, y tengo un home lab donde pruebo todo.
 
