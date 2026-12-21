@@ -23,11 +23,13 @@ Técnico en **administración de sistemas y redes** (ASIR) de Málaga. Monto y m
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
 ### 📂 Proyectos destacados
 
 | Proyecto | Descripción |
 |---|---|
+| [parksmart-malaga](https://github.com/alestagli919/parksmart-malaga) | App en Python (Pygame, Pandas, NumPy) que usa los datos abiertos del Ayuntamiento de Málaga para encontrar aparcamiento: parkings en directo, mapa y estadísticas |
 | [homelab](https://github.com/alestagli919/homelab) | Proxmox, TrueNAS, Nextcloud, VPN WireGuard y monitorización con Prometheus + Grafana |
 | [sysadmin-scripts](https://github.com/alestagli919/sysadmin-scripts) | Bash y PowerShell: backups, healthcheck, alta de usuarios (Linux y AD), diagnóstico de red |
 | [minecraft-server-proxmox](https://github.com/alestagli919/minecraft-server-proxmox) | Servidor de Minecraft en LXC con systemd y acceso por playit.gg |
